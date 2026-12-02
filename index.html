@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roboticando Ideias | Projetos de Arduino</title>
+  <meta name="description" content="Projetos de Arduino feitos na roça: peças, ligações e código de cada vídeo do canal Roboticando Ideias.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo wrap">
+    <a class="marca" href="index.html"><img src="img/logo.png" alt="" onerror="this.style.display='none'">ROBOTICANDO <b>IDEIAS</b></a>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Projetos de Arduino <em>feitos na roça</em></h1>
+      <p class="sub">Peças, ligações e código de cada vídeo do canal. Escolhe um projeto, copia o código e monta o seu.</p>
+      <div class="redes" id="redes"></div>
+    </section>
+
+    <section class="secao">
+      <h2>Projetos</h2>
+      <div class="grade" id="grade"></div>
+    </section>
+
+    <section class="kit" id="kit" hidden>
+      <div>
+        <h2>Começando do zero?</h2>
+        <p>Um kit iniciante já vem com Arduino, protoboard, jumpers, LEDs, buzzer e vários sensores. Dá pra montar boa parte dos projetos daqui.</p>
+      </div>
+      <a class="botao" id="btnKit" href="#" target="_blank" rel="noopener sponsored">Ver kit iniciante</a>
+    </section>
+
+    <section class="encomenda">
+      <h2>Precisa de um projeto sob medida?</h2>
+      <p>Faço projetos com Arduino e ESP32: automação, sensores, alarmes, irrigação e protótipos. Me chama no direct e conta a ideia.</p>
+      <a class="botao" id="btnDirect" href="#">Chamar no direct</a>
+    </section>
+  </main>
+
+  <footer class="rodape wrap">
+    <p>Alguns links de peças são de afiliado: se você comprar por eles, eu ganho uma pequena comissão, sem custo extra pra você.</p>
+    <p>© Roboticando Ideias</p>
+  </footer>
+
+  <script src="js/projetos.js"></script>
+  <script src="js/app.js"></script>
+  <script>montarInicio();</script>
+</body>
+</html>
