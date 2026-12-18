@@ -41,7 +41,7 @@ const PROJETOS = [
       { nome: "Arduino Uno", link: "https://s.shopee.com.br/1BOMxlSjWY" },
       { nome: "Buzzer passivo 5V (melhor pra música)", link: "https://s.shopee.com.br/3LSrY28Kfn" },
       { nome: "LDR (fotoresistor / sensor de luz)", link: "https://s.shopee.com.br/1BOMyPcyRX" },
-      { nome: "Power bank (pra caixa funcionar sem fio no PC)", link: "" },
+      { nome: "Power bank (pra caixa funcionar sem fio no PC)", link: "https://s.shopee.com.br/60U2toP80R" },
     ],
     ligacoes: [
       { de: "Buzzer: perna +", para: "Pino 11" },
