@@ -64,13 +64,13 @@ const PROJETOS = [
     gancho: "Cada nota acende uma cor: grave no verde, média no amarelo, aguda no vermelho.",
     nivel: "Iniciante",
     custo: "",
-    youtube: "",
+    youtube: "KmxKI-1Nr_s",
     instagram: "",
     wokwi: "",
     pecas: [
       { nome: "Arduino Uno", link: "https://s.shopee.com.br/1BOMxlSjWY" },
       { nome: "Buzzer passivo 5V (melhor pra música)", link: "https://s.shopee.com.br/3LSrY28Kfn" },
-      { nome: "Módulo semáforo LED (já vem com resistor)", link: "" },
+      { nome: "Módulo semáforo LED (já vem com resistor)", link: "https://s.shopee.com.br/9KkZYhKoFb" },
       { nome: "Jumpers (kit 120: 40 macho-macho, 40 macho-fêmea, 40 fêmea-fêmea)", link: "https://s.shopee.com.br/2gDAlmiJKo" },
     ],
     ligacoes: [
@@ -96,7 +96,7 @@ const PROJETOS = [
     gancho: "Uma peça só, espetada direto na placa, e zero fio.",
     nivel: "Iniciante",
     custo: "",
-    youtube: "",
+    youtube: "vFSM2LsW76o",
     instagram: "",
     wokwi: "",
     pecas: [
@@ -226,7 +226,7 @@ const PROJETOS = [
       { nome: "Ponte H L298N", link: "https://s.shopee.com.br/1gKdZqarVz" },
       { nome: "Mini bomba d'água", link: "https://s.shopee.com.br/1gKdZOQW7M" },
       { nome: "Sensor de umidade do solo (ou 2 fios de garfinho)", link: "https://s.shopee.com.br/LpFz1gqCT" },
-      { nome: "Mangueirinha", link: "" },
+      { nome: "Mangueirinha", link: "https://s.shopee.com.br/1gL8Qg8NXh" },
     ],
     ligacoes: [
       { de: "Sensor (garfinho): fio 1", para: "A0" },
